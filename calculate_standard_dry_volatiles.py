@@ -1,10 +1,10 @@
 import pandas as pd
 
 def calculate_standard_dry_volatiles(biomass_name, moisture, ash, fixed_carbon, ult_c, ult_h, ult_o, lhv_biomass):
-    \"\"\"
+    """
     Calculates the empirical chemical formula and Enthalpy of Formation (Hf) 
     of the pure Dry Volatile Matter, isolating it from moisture and fixed carbon.
-    \"\"\"
+    """
     # --- 1. MASS BREAKDOWN (100g AR Basis) ---
     m_sample = 100.0
     m_moisture = m_sample * (moisture / 100.0)
